@@ -18,7 +18,7 @@ const startServer = async () => {
         console.error("Missing MONGO_URI in .env");
         process.exit(1);
     }
- console.log("MONGO_URI:", process.env.MONGO_URI);
+
     try {
         await mongoose.connect(process.env.MONGO_URI);
 
